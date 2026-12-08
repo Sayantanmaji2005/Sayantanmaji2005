@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCenter" cx="55%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="url(#bgGrad)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="url(#glowLeft)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="url(#glowRight)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="url(#glowCenter)"/>
+  <rect x="2" y="2" width="1196" height="246" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Top bar window dots + status pill -->
+  <circle cx="38" cy="34" r="5.5" fill="#F43F5E"/>
+  <circle cx="58" cy="34" r="5.5" fill="#F59E0B"/>
+  <circle cx="78" cy="34" r="5.5" fill="#10B981"/>
+  <text x="102" y="38.5" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#64748B" letter-spacing="1.2">~/sayantanmaji2005/profile.tsx</text>
+
+  <rect x="945" y="20" width="220" height="28" rx="14" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="965" cy="34" r="4.5" fill="#10B981"/>
+  <text x="980" y="38" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#A7F3D0" letter-spacing="0.8">BUILDING &amp; SHIPPING</text>
+
+  <!-- Modern geometric terminal emblem -->
+  <rect x="52" y="78" width="84" height="84" rx="20" fill="#0F172A" stroke="url(#accentGrad)" stroke-width="2"/>
+  <path d="M74 106 L90 120 L74 134" fill="none" stroke="#38BDF8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="96" y1="134" x2="116" y2="134" stroke="#F472B6" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Display Name & Role -->
+  <text x="162" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">SAYANTAN MAJI</text>
+  <rect x="162" y="132" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
+  <text x="162" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">Full-Stack Engineer  •  AI Systems Builder  •  CSE @ HIT</text>
+
+  <!-- Bottom tech micro-pills -->
+  <rect x="162" y="186" width="118" height="28" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <text x="221" y="204" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">VOICE AI</text>
+
+  <rect x="292" y="186" width="136" height="28" rx="8" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.35"/>
+  <text x="360" y="204" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#A5B4FC">FULL-STACK</text>
+
+  <rect x="440" y="186" width="126" height="28" rx="8" fill="#1E293B" stroke="#F472B6" stroke-opacity="0.35"/>
+  <text x="503" y="204" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#F9A8D4">UI / UX CRAFT</text>
+
+  <rect x="578" y="186" width="136" height="28" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.35"/>
+  <text x="646" y="204" text-anchor="middle" font-family="'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#6EE7B7">CLOUD &amp; APIS</text>
+
+  <!-- Right subtle decorative waveform -->
+  <g stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <line x1="990" y1="125" x2="990" y2="145"/>
+    <line x1="1006" y1="112" x2="1006" y2="158"/>
+    <line x1="1022" y1="98" x2="1022" y2="172"/>
+    <line x1="1038" y1="116" x2="1038" y2="154"/>
+    <line x1="1054" y1="90" x2="1054" y2="180"/>
+    <line x1="1070" y1="108" x2="1070" y2="162"/>
+    <line x1="1086" y1="120" x2="1086" y2="150"/>
+    <line x1="1102" y1="102" x2="1102" y2="168"/>
+    <line x1="1118" y1="118" x2="1118" y2="152"/>
+    <line x1="1134" y1="128" x2="1134" y2="142"/>
+  </g>
+</svg>

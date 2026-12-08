@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 235" width="880" height="235">
+  <defs>
+    <linearGradient id="pBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="pAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="233" rx="18" fill="#0B0F19" stroke="url(#pBorder)" stroke-width="1.2"/>
+  <line x1="538" y1="22" x2="538" y2="213" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left header -->
+  <text x="28" y="38" font-family="'Cascadia Code', ui-monospace, monospace" font-size="13" font-weight="700" fill="#38BDF8" letter-spacing="1">whoami // BUILDER MINDSET</text>
+
+  <!-- Row 1: Education -->
+  <rect x="28" y="54" width="28" height="28" rx="8" fill="#111827" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <path d="M35 67 L42 63 L49 67 L42 71 Z" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M38 69 v4 c0 1.5 8 1.5 8 0 v-4" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="68" y="72" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#E2E8F0"><tspan font-weight="700" fill="#F8FAFC">Education:</tspan> B.Tech CSE @ Haldia Institute of Technology</text>
+
+  <!-- Row 2: Building -->
+  <rect x="28" y="92" width="28" height="28" rx="8" fill="#111827" stroke="#10B981" stroke-opacity="0.4"/>
+  <path d="M42 99 v12 M38 103 v4 M46 101 v8" stroke="#34D399" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="68" y="110" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#E2E8F0"><tspan font-weight="700" fill="#F8FAFC">Active Builds:</tspan> INDICA (Voice AI) &amp; Apna-Bite Platform</text>
+
+  <!-- Row 3: Architecture -->
+  <rect x="28" y="130" width="28" height="28" rx="8" fill="#111827" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <polygon points="42,137 49,141 42,145 35,141" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+  <polyline points="35,146 42,150 49,146" fill="none" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="68" y="148" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#E2E8F0"><tspan font-weight="700" fill="#F8FAFC">Core Focus:</tspan> Full-Stack Systems, AI Workflows &amp; High-Craft UI</text>
+
+  <!-- Row 4: Deployment -->
+  <rect x="28" y="168" width="28" height="28" rx="8" fill="#111827" stroke="#F472B6" stroke-opacity="0.4"/>
+  <polyline points="37,183 41,179 44,182 48,176" fill="none" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="68" y="186" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13.5" fill="#E2E8F0"><tspan font-weight="700" fill="#F8FAFC">Production:</tspan> Cloud apps on Vercel, MongoDB Atlas &amp; REST APIs</text>
+
+  <!-- Right header -->
+  <text x="564" y="38" font-family="'Cascadia Code', ui-monospace, monospace" font-size="13" font-weight="700" fill="#A78BFA" letter-spacing="1">focus.json // DOMAINS</text>
+
+  <!-- Domain pills -->
+  <rect x="564" y="56" width="286" height="34" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <circle cx="584" cy="73" r="4" fill="#38BDF8"/>
+  <text x="598" y="78" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#E0F2FE">AI &amp; Voice Intelligence Systems</text>
+
+  <rect x="564" y="98" width="286" height="34" rx="10" fill="#111827" stroke="#818CF8" stroke-opacity="0.4"/>
+  <circle cx="584" cy="115" r="4" fill="#818CF8"/>
+  <text x="598" y="120" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#E0E7FF">Full-Stack Web Engineering</text>
+
+  <rect x="564" y="140" width="286" height="34" rx="10" fill="#111827" stroke="#34D399" stroke-opacity="0.4"/>
+  <circle cx="584" cy="157" r="4" fill="#34D399"/>
+  <text x="598" y="162" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#D1FAE5">Scalable Backend &amp; API Design</text>
+
+  <rect x="564" y="182" width="286" height="34" rx="10" fill="#111827" stroke="#F472B6" stroke-opacity="0.4"/>
+  <circle cx="584" cy="199" r="4" fill="#F472B6"/>
+  <text x="598" y="204" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="700" fill="#FCE7F3">Editorial &amp; Glassmorphic UI Craft</text>
+</svg>
