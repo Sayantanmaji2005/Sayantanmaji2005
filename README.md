@@ -183,8 +183,8 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sayantanmaji2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" height="175" alt="Sayantan Maji GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayantanmaji2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="175" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=sayantanmaji2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" height="175" alt="Sayantan Maji GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayantanmaji2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="175" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -192,7 +192,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sayantanmaji2005&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=818CF8&point=F472B6" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sayantanmaji2005&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=818CF8&point=F472B6" alt="GitHub Activity Graph" />
 </p>
 
 ---
